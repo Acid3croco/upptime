@@ -4,18 +4,20 @@
     "url": "https://depanne.veyxzer.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/depanne.veyxzer.com.ico",
     "slug": "depannemoi",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 770,
     "timeDay": 678,
     "timeWeek": 722,
     "timeMonth": 741,
     "timeYear": 770,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-24": 3
+    }
   },
   {
     "name": "mail",
@@ -76,18 +78,20 @@
     "url": "https://devboost.veyxzer.com/",
     "icon": "https://icons.duckduckgo.com/ip3/devboost.veyxzer.com.ico",
     "slug": "devboost",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.83%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 768,
     "timeDay": 685,
     "timeWeek": 689,
     "timeMonth": 753,
     "timeYear": 768,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-24": 2
+    }
   },
   {
     "name": "devboost-evadoit",
@@ -112,10 +116,10 @@
     "url": "https://massifier.veyxzer.com/",
     "icon": "https://icons.duckduckgo.com/ip3/massifier.veyxzer.com.ico",
     "slug": "massifier",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 752,
@@ -123,17 +127,19 @@
     "timeWeek": 780,
     "timeMonth": 713,
     "timeYear": 752,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-24": 2
+    }
   },
   {
     "name": "massifier-3",
     "url": "https://massifier-3.veyxzer.com/",
     "icon": "https://icons.duckduckgo.com/ip3/massifier-3.veyxzer.com.ico",
     "slug": "massifier-3",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 749,
@@ -141,7 +147,9 @@
     "timeWeek": 832,
     "timeMonth": 725,
     "timeYear": 749,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-24": 2
+    }
   },
   {
     "name": "pure-vibe-society",
@@ -166,10 +174,10 @@
     "url": "https://packgame.veyxzer.com/",
     "icon": "https://icons.duckduckgo.com/ip3/packgame.veyxzer.com.ico",
     "slug": "packgame",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 920,
@@ -178,7 +186,8 @@
     "timeMonth": 876,
     "timeYear": 920,
     "dailyMinutesDown": {
-      "2026-11-03": 20
+      "2026-11-03": 20,
+      "2026-12-24": 2
     }
   },
   {
@@ -186,10 +195,10 @@
     "url": "https://bingo.veyxzer.com/",
     "icon": "https://icons.duckduckgo.com/ip3/bingo.veyxzer.com.ico",
     "slug": "bingo",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 733,
@@ -197,17 +206,19 @@
     "timeWeek": 706,
     "timeMonth": 721,
     "timeYear": 733,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-24": 1
+    }
   },
   {
     "name": "viz",
     "url": "https://viz.veyxzer.com/",
     "icon": "https://icons.duckduckgo.com/ip3/viz.veyxzer.com.ico",
     "slug": "viz",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 869,
@@ -215,7 +226,9 @@
     "timeWeek": 865,
     "timeMonth": 842,
     "timeYear": 869,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-24": 1
+    }
   },
   {
     "name": "viz-asso6",
